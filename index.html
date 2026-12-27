@@ -36,7 +36,7 @@
           <a class="button primary" href="https://play.google.com/store/apps/details?id=com.xiaoc.ordercalculator">Google Play 安裝／更新</a>
           <a class="button secondary" href="https://docs.google.com/forms/d/e/1FAIpQLSfcZ2h7QMcfCdXkA_WD8o_FB3wdtGkZvESkRhy4cFeCzS8nsg/viewform">回報問題</a>
         </div>
-        <p class="release-note">目前 Google Play 台灣正式版為 v1.0.22。v1.0.24 已於 2026-11-26 提交 Google Play，尚未上架。更新前可先匯出完整備份，再由 Google Play 更新。</p>
+        <p class="release-note">Google Play 台灣正式版為 v1.0.24。v1.0.25 已於 2026-12-28 提交 Google Play，尚未上架。更新前可先匯出完整備份，再由 Google Play 更新。</p>
       </div>
       <div class="phone-wrap" aria-label="接單計算機 v1.0.22 跑單頁辨識結果，虛構訂單">
         <div class="phone">
@@ -46,8 +46,8 @@
     </section>
 
     <section class="proof-strip" aria-label="產品重點">
-      <div><strong>NT$245</strong><span>預設時薪，可修改</span></div>
-      <div><strong>NT$45</strong><span>每單最低保底</span></div>
+      <div><strong>NT$256.25</strong><span>2027 預設時薪（v1.0.25）</span></div>
+      <div><strong>NT$47.1</strong><span>2027 每單保障（v1.0.25）</span></div>
       <div><strong>OCR</strong><span>店名、單號與地址</span></div>
       <div><strong>本機</strong><span>資料不需註冊帳號</span></div>
     </section>
@@ -84,7 +84,7 @@
 
     <section class="section" id="release-notes">
       <div class="section-heading">
-        <p class="eyebrow">v1.0.22 已上架</p>
+        <p class="eyebrow">v1.0.24 已上架</p>
         <h2>手動截圖與訂單辨識</h2>
       </div>
       <ul>
@@ -94,11 +94,11 @@
         <li>新版移除背景自動截圖、操作示範及上下班打卡。原有截圖與上班時段可隨完整備份還原；有完整起訖的舊時段仍可查看歷史時薪。</li>
       </ul>
       <p><a href="privacy.html#delivery-read">查看輔助讀取的資料用途與關閉方式</a></p>
-      <h3>v1.0.24 更新內容</h3>
+      <h3>v1.0.25 更新內容（已提交審查）</h3>
       <ul>
-        <li>修正 Uber Eats 取餐頁單號旁的箭頭造成整頁辨識或框選漏讀的問題。</li>
-        <li>改善合併顯示的取餐文字，減少輔助讀取時店名重複或混入抵達提示。</li>
-        <li>週統計的預估收入總額與長條圖一致。選取日期或切換平台時，大字金額也會同步更新。</li>
+        <li>依台灣接單時間切換費率。2027 年 1 月 1 日起，新單預設時薪由 245 元調為 256.25 元，每單保障由 45 元調為 47.1 元。其他自訂時薪沿用。</li>
+        <li>改善 Uber Eats 取餐與送餐頁、歡樂送、Direct 優物流及 foodpanda 的店名辨識。多單無法確定歸屬時，可手動選擇。</li>
+        <li>減少地址、導航路名與商家備註混入店名，改善單號英數字混淆。請核對結果，必要時手動更正。</li>
       </ul>
     </section>
 
@@ -136,7 +136,8 @@
       </div>
       <div class="formula">
         <span>單筆預估薪水</span>
-        <strong>max（法定計費分鐘 × 時薪 ÷ 60，NT$45）</strong>
+        <strong>計費分鐘 × 時薪 ÷ 60，與每單保障取較高者</strong>
+        <small>2026 年預設時薪 NT$245、每單保障 NT$45。v1.0.25 起支援 2027 年預設時薪 NT$256.25、每單保障 NT$47.1。</small>
         <small>未滿 30 秒捨去、30 秒以上進位 1 分鐘；金額依規則進位至小數第 1 位。跨午夜仍整筆歸在接單日。</small>
       </div>
     </section>
@@ -158,7 +159,7 @@
 
     <section class="section final-cta">
       <div>
-        <p class="eyebrow">Google Play 台灣商店・v1.0.22</p>
+        <p class="eyebrow">Google Play 台灣商店・v1.0.24</p>
         <h2>直接從商店安裝。</h2>
         <p>適用於台灣地區 18 歲以上外送工作者，Android 8.0 以上。免費下載，主 App 可能顯示廣告；懸浮工具不顯示廣告。</p>
       </div>
